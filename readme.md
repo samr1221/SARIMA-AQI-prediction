@@ -97,16 +97,6 @@ Where:
 
 ---
 
-## 📈 Visualizations
-
-(Add your graphs here)
-
-Example:
-
-* Actual vs Predicted AQI
-* Seasonal decomposition plot
-* Forecast trend graph
-
 ---
 
 ## 🚀 Future Improvements
@@ -116,11 +106,6 @@ Example:
 * Deploy model as a web dashboard
 * Improve accuracy using larger datasets
 
----
-
-## 📷 Demo
-
-(Add screenshots or output images here)
 
 ---
 
